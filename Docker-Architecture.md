@@ -9,6 +9,9 @@ Design architecture for PHSS running in Docker Container
 - Apache httpd (Web Service)
 - PHP5.6+ (Server-side Scripting)
 - Composer (PHP Dependency Management)
+- Ansible (Config Management)?
+- phpLDAPAdmin (LDAP Administration)?
+- phpPgAdmin (PostgreSQL Administration)?
 
 ## Configuration
 - Storage: 2GB
