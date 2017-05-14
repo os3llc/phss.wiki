@@ -12,6 +12,6 @@ Design architecture for PHSS running in Docker Container
 
 ## Configuration
 - Storage: 2GB
--- Slides: 680MB
--- DB: 100 MB
--- Software: 1GB
+    - Slides: 680MB
+    - DB: 100 MB
+    - Software: 1GB
