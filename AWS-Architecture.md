@@ -1,10 +1,24 @@
 # PHSS Cloud Architecture
 
 ## AWS Services
-- RDS (PostgreSQL): Hymn data.
-- Simple AD: User accounts and groups.
+- RDS (PostgreSQL)
+    - Hymn data (songs, titles, verses, metadata)
+    - User accounts
+        - PHSS Roles
+        - Authentication Federations (Google, Yahoo, Github, Facebook, etc.)
+    - Organizations
+        - Authentication Federations (ADFS, SAML, OAUTH, etc.)
+    - Group Roles
+- Simple AD
+    - User accounts
+        - Account information
+        - Authentication
+        - Password management
+        - Expiration
+    - Organizations
+        - Expiration
+    - Groups
 - S3: Hymn images
-- DynamoDB: Hymn image metadata
 - EC2: Web Application Layer
     - Amazon Linux
     - Apache httpd
